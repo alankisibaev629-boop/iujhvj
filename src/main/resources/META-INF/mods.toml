@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="zombieapocalypse"
+version="1.1.0"
+displayName="Zombie Apocalypse: Smart Zombies"
+description='''
+Зомби с памятью и тактикой: учатся на ошибках (своих и чужих), обходят ловушки,
+заходят с флангов, окружают, прячутся от взгляда, слышат шаги, чавканье, ломание блоков и выстрелы TaCZ, зовут стаю и атакуют ордами.
+'''
+
+[[dependencies.zombieapocalypse]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.zombieapocalypse]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
